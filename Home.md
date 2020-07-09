@@ -28,3 +28,12 @@ The default settings of the Collada importer result in an armature that only con
 Tick `Find Bone Chains` to get a connected bone hierarchy.
 
 Also, the FBX exporter may give better results (TODO: verify this).
+
+## Animations
+### The keyframe grid
+| Keyframe time | Keyframe data       | Info |
+| ------------- | -------------       | ---- |
+| (time)        | (array of node DQs) |      |
+| 0   | \[ \[0, 0, 0, 1, 0, 0, 0, 0 \], \[ \[0, 0, 0, 1, 0, 0, 0, 0 \], \[ \[0, 0, 0, 1, 0, 0, 0, 0 \] \] | Keyframe at time 0, 3 node DQs, each set to the identity DQ (no change in transform) |
+| ...   | \[ \[0, 0, 0, 1, 0, 0, 0, 0 \], \[ \[0, 0, 0, 1, 0, 0, 0, 0 \], \[ \[0, 0, 0, 1, 0, 0, 0, 0 \] \] | Somewhere in between |
+| 1   | \[ \[0, 0, 0, 1, 0, 0, 0, 0 \], \[ \[0, 0, 0, 1, 0, 0, 0, 0 \], \[ \[0, 0, 0, 1, 0, 0, 0, 0 \] \] | Keyframe at time 1, 3 node DQs, each set to the identity DQ (no change in transform) |
