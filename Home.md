@@ -37,7 +37,7 @@ The way it works is a lot like operator chaining in e.g. C/C++.
 The second argument to smf_dq_create_from_matrix, here nodeDQ, is the DQ to store the result in.
 It is the _reference_ to nodeDQ that is returned, making it possible to immediately call smf_dq_normalize on it.
 
-A good introduction to dual quaternions can be found here: http://web.cs.iastate.edu/~cs577/handouts/dual-quaternion.pdf
+A good introduction to dual quaternions can be found at http://web.cs.iastate.edu/~cs577/handouts/dual-quaternion.pdf and at  https://borodust.org/public/shared/beginner_dual_quats.pdf
 
 There are three possible definitions for the conjugate of a dual quaternion. The second one is the one used by SMF.
 
