@@ -11,8 +11,9 @@ A DQ contains both a rotation and a translation and the way they are stored in t
 
 So a node DQ represents: 
 
-* An orientation, given by the real quaternion
-* A translation to the node location, given indirectly by the dual quaternion
+* An orientation, given by the real part of the DQ
+* A translation to the node location, given indirectly by the dual part of the DQ
 
 For the more visually inclined: 
 
+![What a DQ represents visually](https://www.dropbox.com/s/hwbtjfrrs3dyot5/dq_visually.png?raw=1)
