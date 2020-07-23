@@ -25,3 +25,10 @@ This updates a couple of important values of the node:
 * WorldDQConjugate
 * LocalDQ
 * LocalDQConjugate
+
+When the node is a bone its orientation is taken from the vector from its parent to itself.
+In that case the node DQ is updated based on that information.
+
+> ```anim_rig_update_bindmap(rigIndex)```
+
+Update the bindmap for the given `rigIndex`.
