@@ -12,9 +12,9 @@ The first 4 elements contain the real part, the next 4 elements contain the dual
 ```identity = [0, 0, 0, 1, 0, 0, 0, 0];```
 
 A DQ contains both a rotation and a translation and the way they are stored in the DQ makes the order rotate followed by translate.
-> ```qr = [nx*sin(angle/2), ny*sin(angle/2), yz*sin(angle/2), cos(angle/2), 0, 0, 0, 0];```
+> ```qr = [nx*sin(angle/2), ny*sin(angle/2), yz*sin(angle/2), cos(angle/2), 0, 0, 0, 0];  // Pure rotation DQ```
 
-> ```qt = [0, 0, 0, 1, tx/2, ty/2, tz/2, 0];```
+> ```qt = [0, 0, 0, 1, tx/2, ty/2, tz/2, 0];  // Pure translation DQ```
 
 > ```q = qt * qr;```
 
@@ -27,9 +27,15 @@ For the more visually inclined:
 
 ![What a DQ represents visually](https://www.dropbox.com/s/hwbtjfrrs3dyot5/dq_visually.png?raw=1)
 ### Common DQs
+> __Note__ All these DQs are represented in SMF's format, i.e. [x, y, z, w]
 #### Identity
 > ```[0, 0, 0, 1, 0, 0, 0, 0]```
-> ```[
+#### X axis
+> ```[0, 0, 0, 1, .5, 0, 0, 0]```
+#### Y axis
+> ```[0, 0, 0, 1, 0, .5, 0, 0]```
+#### Z axis
+> ```[0, 0, 0, 1, 0, 0, .5, 0]```
 ### DQ transform chaining
 Nodes are part of a parent-child relationship so this means that a child node is first transformed using its own DQ and then its parent DQ. The order in which transforms are executed is right to left: 
 > ```resulting_DQ = parent_DQ * child_DQ;```
@@ -41,3 +47,11 @@ _TODO_ clarify this a bit more. Make it visual/visible.
 > ```p' = dq * p * dq_conjugate;```
 
 `Sandwich` the point p between dq_conjugate on the right and dq on the left. That's it.
+### Bone hierarchies
+If we consider each DQ to represent a rotation followed by a translation then we have a clean way to represent parent-child transformations.
+Let's say we have one parent node and one child node. The child's DQ is dq1 = dq1.t * dq1.r (i.e. first rotate then translate) and the parent's DQ is dq2 = dq2.t * dq2.r (again, first rotate then translate).
+Then the resulting transform becomes: 
+> ```dqr = dq2 * dq1 = dq2.t * dq2.r * dq1.t * dq1.r```
+
+When this is read from right to left it is clear which transformations occur and in what order.
+dq1 is the child node's local DQ. dqr is the child node's world DQ. dq2 is the parent node's local DQ and also its world DQ.
