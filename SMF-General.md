@@ -55,3 +55,21 @@ Then the resulting transform becomes:
 
 When this is read from right to left it is clear which transformations occur and in what order.
 dq1 is the child node's local DQ. dqr is the child node's world DQ. dq2 is the parent node's local DQ and also its world DQ.
+
+## Skinning
+### Transform formulas
+> ```
+> vec3 anim_rotate(vec3 v)
+> {
+> 	return v + 2. * cross(blendReal.xyz, cross(blendReal.xyz, v) + blendReal.w * v);
+> }
+> vec3 anim_transform(vec3 v)
+> {
+> 	return anim_rotate(v) + blendTranslation;
+> }
+> ```
+Notice the rotate first, then translate.
+Skinning is done using up to 4 bone weights.
+
+The position is transformed by this formula.
+The normal is only rotated, to avoid issues that can occur because of non-uniform scaling as described in this article on [The Normal Matrix](https://www.lighthouse3d.com/tutorials/glsl-12-tutorial/the-normal-matrix/).
