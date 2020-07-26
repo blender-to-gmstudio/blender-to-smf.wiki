@@ -73,3 +73,7 @@ Skinning is done using up to 4 bone weights.
 
 The position is transformed by this formula.
 The normal is only rotated, to avoid issues that can occur because of non-uniform scaling as described in this article on [The Normal Matrix](https://www.lighthouse3d.com/tutorials/glsl-12-tutorial/the-normal-matrix/).
+
+## Samples
+Samples contain the bone DQs at a given time in the animation.
+They are sent to the shader directly via the `u_boneDQ` uniform.
