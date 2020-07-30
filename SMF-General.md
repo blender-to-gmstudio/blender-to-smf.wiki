@@ -41,6 +41,8 @@ TODO: detail this part a bit.
 #### Z axis
 > ```[0, 0, 0, 1, 0, 0, .5, 0]```
 ### DQ transform chaining
+![Chaining transforms, world and local DQs](https://user-images.githubusercontent.com/24955219/88925771-493d9280-d275-11ea-86d9-98dca09439e3.png)
+
 Nodes are part of a parent-child relationship so this means that a child node is first transformed using its own DQ and then its parent DQ. The order in which transforms are executed is right to left: 
 > ```resulting_DQ = parent_DQ * child_DQ;```
 
