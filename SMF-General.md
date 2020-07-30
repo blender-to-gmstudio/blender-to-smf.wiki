@@ -26,6 +26,10 @@ So a node DQ represents:
 For the more visually inclined: 
 
 ![What a DQ represents visually](https://www.dropbox.com/s/hwbtjfrrs3dyot5/dq_visually.png?raw=1)
+### Why not just use a quaternion + translation vector?
+Dual quaternions have a couple of interesting mathematical properties that make them very suitable for transformations.
+TODO: detail this part a bit.
+
 ### Common DQs
 > __Note__ All these DQs are represented in SMF's format, i.e. [x, y, z, w]
 #### Identity
