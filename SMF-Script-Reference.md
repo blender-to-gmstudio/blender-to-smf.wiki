@@ -2,6 +2,14 @@
 ## Supplementary scripts
 ### Math
 #### Dual quaternion
+> ```smf_dq_multiply(R, S, targetDQ)```
+
+Multiply S by R, store the result in targetDQ.
+
+```targetDQ = R * S;```
+
+For transforms this means "first apply S, then R".
+
 > ```smf_dq_get_conjugate(DQ, targetDQ)```
 
 Get the conjugate of DQ and store the result in targetDQ.
