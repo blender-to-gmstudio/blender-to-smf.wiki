@@ -38,11 +38,15 @@ Animations are stored in a _delta local DQ_ that is the difference between the f
 
 ### Untransformed Bone
 
+[[images/smf_animation_node_untransformed.png]]
+
 ```
 angle: 0 - translation:{ { 0,0,0 },  }
 ```
 
 ### Transformed Bone
+
+[[images/smf_animation_node_transformed.png]]
 
 ```
 angle: 89.69 - translation:{ { -3.98,-0.00,4.00 },  }
