@@ -35,8 +35,16 @@ Therefore node 3 has local coordinates (4, 0, 0).
 
 ## Animations
 Animations are stored in a _delta local DQ_ that is the difference between the final node transform and the rig node (or bind pose) transform.\
+The formula is: 
+
+``` keyframe_DQ = delta_local_DQ * bind_DQ;```
+
+> __Important__ The delta local dual quaternion contains both a rotation and a translation!
+
+> __Good-to-know__ It is the final DQ in local space that's stored in the SMF file.
 
 ### Untransformed Bone
+The untransformed bone coincides with the bone in its bind position. The delta local dual quaternion is therefore [the identity DQ](https://github.com/blender-to-gmstudio/blender-to-smf/wiki/SMF-General#identity).
 
 [[images/smf_animation_node_untransformed.png]]
 
@@ -45,16 +53,11 @@ angle: 0 - translation:{ { 0,0,0 },  }
 ```
 
 ### Transformed Bone
+The transformed bone can be anywhere in local space. The following image shows bone3/node3 rotated by the local (and in this case also global) y axis.
+The translation is (-4, 0 4). This is the change in location of the node in local space.
 
 [[images/smf_animation_node_transformed.png]]
 
 ```
 angle: 89.69 - translation:{ { -3.98,-0.00,4.00 },  }
 ```
-
-The formula is: 
-
-``` keyframe_DQ = delta_local_DQ * bind_DQ;```
-> __Important__ The delta local dual quaternion contains both a rotation and a translation!
-
-> __Good-to-know__ It is the final DQ in local space that's stored in the SMF file.
