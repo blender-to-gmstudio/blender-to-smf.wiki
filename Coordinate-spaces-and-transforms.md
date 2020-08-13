@@ -1,4 +1,3 @@
-# Coordinate spaces and transformations
 This page gives an overview of the coordinate systems used by SMF.
 
 ## Coordinate system handedness
