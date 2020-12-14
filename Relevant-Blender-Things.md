@@ -6,4 +6,5 @@ The following are Blender functions for working with dual quaternions using the 
 https://gist.github.com/bartteunis/1a8d6a5c2873fa148dfd89f0303c4dd0
 
 ### Important
-[PoseBone.rotation_quaternion](https://docs.blender.org/api/current/bpy.types.PoseBone.html#bpy.types.PoseBone.rotation_quaternion) **==** [PoseBone.matrix_basis.to_quaternion()](https://docs.blender.org/api/current/bpy.types.PoseBone.html#bpy.types.PoseBone.matrix_basis)
+[PoseBone.rotation_quaternion](https://docs.blender.org/api/current/bpy.types.PoseBone.html#bpy.types.PoseBone.rotation_quaternion) **==** [PoseBone.matrix_basis.to_quaternion()](https://docs.blender.org/api/current/bpy.types.PoseBone.html#bpy.types.PoseBone.matrix_basis) \
+https://blenderartists.org/t/whats-the-difference-of-pose-bones-matrix-basis-matrix-matrix-channel/529837
