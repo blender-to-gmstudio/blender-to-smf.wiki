@@ -18,6 +18,15 @@ The DQ conjugate is defined as:
 ```dq* = dqr* + dqd* ϵ```
 
 (i.e. take the conjugate of both the real and the dual quaternion)
+
+#### Vector
+> ```vector_orthogonalize(normal, vector)```
+
+Orthogonalizes a vector to a normal.
+
+This function projects the vector onto the normal. Which is then multiplied by the normal.
+This gives the vector that needs to be subtracted from the vector to get a new vector that is orthogonal to the given normal (i.e. makes a right angle with it)
+
 ## Skeletal animation
 ### Rigging
 > ```rig_create()```
