@@ -1,1 +1,1 @@
-SMF Format
+[SMF Format](https://github.com/blender-to-gmstudio/blender-to-smf/wiki/SMF-Format)
