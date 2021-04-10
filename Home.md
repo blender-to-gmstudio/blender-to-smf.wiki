@@ -6,15 +6,6 @@ Important things:
 * nodes vs bones
 * format differences (v6, v7, ...)
 
-## Supported rigs
-There are a few things to keep in mind when exporting to SMF. Not all rigs that you make in Blender are supported.
-### Disconnected bones
-Rigs that contain disconnected bones cannot be exported to SMF.
-
-A disconnected bone is a bone that has a parent bone but is not directly attached to it.
-
-More info can be found in the Blender manual under [Parenting](https://docs.blender.org/manual/en/latest/animation/armatures/bones/editing/parenting.html).
-
 An armature _can_ contain multiple root bones.
 
 ### Use a single root bone per bone hierarchy
