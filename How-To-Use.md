@@ -16,7 +16,7 @@ For this to work correctly, images should either be linked _directly_ as the inp
 Visually, it should look like one of the following:
 |Directly Linked|Indirectly Linked|
 |--|--|
-|[[images/indirectly_linked_texture_image.png]]|[[images/directly_linked_texture_image.png]]|
+
 
 ## Preparing animations from different file formats
 ### Collada
