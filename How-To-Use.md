@@ -13,8 +13,10 @@ In the export settings you can currently define two additional options.\
 ## Exporting texture images
 The exporter can pack images linked to the materials in the SMF file.\
 For this to work correctly, images should either be linked _directly_ as the input to the `Material Output` node or _indirectly_ through a single shader node of any type (Principled BSDF, Diffuse BSDF, ...).\
-Visually, it should look like one of the following: 
-
+Visually, it should look like one of the following:
+|Directly Linked|Indirectly Linked|
+|--|--|
+|[[images/indirectly_linked_texture_image.png]]|[[images/directly_linked_texture_image.png]]|
 
 ## Preparing animations from different file formats
 ### Collada
