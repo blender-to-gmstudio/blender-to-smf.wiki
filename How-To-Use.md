@@ -18,7 +18,7 @@ Visually, the shader node setup should look like one of the following:
 |Indirectly Linked|Directly Linked|
 |--|--|
 |[[images/indirectly_linked_texture_image.png]]|[[images/directly_linked_texture_image.png]]|
-
+>__Note__: SMF supports a single texture per mesh. If you want to include all assigned materials, make sure to split meshes by material before exporting.
 ## Exporting Animations
 SMF supports multiple animations. Blender also supports this, _in a way_, by allowing you to link multiple actions to the same armature via [Nonlinear Animation](https://docs.blender.org/manual/en/latest/editors/nla/index.html).
 
