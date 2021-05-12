@@ -10,7 +10,7 @@ All objects should have all modifiers, except the armature, applied.\
 Navigate to `File` > `Export` > `SMF`.\
 Select the export options that you want to use and save the SMF file.
 
-In the export settings you can currently define a couple of additional options, as shown below: 
+In the export settings you can currently define a couple of additional options. The default settings are shown below.
 
 [[images/export_options_screenshot.png]]
 
@@ -24,8 +24,7 @@ Visually, the [shader node](https://docs.blender.org/manual/en/latest/render/sha
 >__Note__ SMF supports a single texture per mesh. If you want to include all assigned materials, make sure to split meshes by material before exporting.
 ## Exporting Animations
 SMF supports multiple animations. Blender also supports this, _in a way_, by allowing you to link multiple [actions](https://docs.blender.org/manual/en/latest/animation/actions.html) to the same armature via [Nonlinear Animation](https://docs.blender.org/manual/en/latest/editors/nla/index.html).
->__Note__ Throughout this wiki the terms `action` and `animation` are used interchangeably. \
-You could say that in Blender, `actions` are used to store the `animation` data. In SMF, `animation` data is stored in `animations`.
+>__Note__ Throughout this wiki the terms `action` and `animation` are used interchangeably. You could say that, in Blender, `actions` are used to store animation data. In SMF, `animations` store animation data.
 ### Export NLA Tracks
 By default the exporter checks if the selected armature object has an action set.\
 In this case the action is exported and the SMF model will contain a single animation.
@@ -42,6 +41,11 @@ You can choose to export either keyframes or samples.
 `Keyframes` exports the actual keyframes of the animation. Every moment where a keyframe is set for at least one bone is considered a keyframe.
 
 `Samples` creates _new_ keyframes for the animations that are exported, by chopping up the entire action in `subdivisions` equal pieces. The number of keyframes that are exported for an animation is `subdivisions+1`, including one at the start (SMF keyframe time 0) and one at the end (SMF keyframe time 1).
+
+### Sample Frame Multiplier
+This value isn't used directly by the exporter itself. It corresponds to SMF's `Sample Frame Multiplier` setting.\
+The value that you define here is the sample frame multiplier value that gets exported for each animation.
+
 ## Preparing animations from different file formats
 ### Collada
 Enable the following Armature Options when importing models: 
@@ -52,4 +56,16 @@ Enable the following Armature Options when importing models:
 TODO
 
 ### MakeHuman
+TODO
+
+## Things to keep in mind
+### Mapping the root bone
+Blender uses [bones](https://docs.blender.org/manual/en/latest/animation/armatures/bones/index.html) while SMF uses nodes. Because Blender has no concept of nodes - it does mention `joints` - it means that two bones that have their head _joint_ in the same location don't have a shared parent _node_.\
+Because of this you should make sure to have a single root bone in Blender that acts as the root node in SMF. The root bone's head is never exported.
+
+### Disconnected bones/Detached nodes
+Blender allows for disconnected bones (see the Blender manual page on [Parenting](https://docs.blender.org/manual/en/latest/animation/armatures/bones/editing/parenting.html)). This Blender feature largely corresponds to the detached nodes feature of SMF.\
+Since, in the general case, bones' tails are exported the exporter inserts an additional SMF node for each disconnected bone to represent its head. This way, the rig comes out identical. The special case is the root bone, which acts directly as the root node.
+
+### Power of two textures
 TODO
