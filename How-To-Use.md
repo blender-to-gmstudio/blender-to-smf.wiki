@@ -5,7 +5,7 @@
 
 For more information on this you can check out Blender's manual page [on add-ons](https://docs.blender.org/manual/en/latest/editors/preferences/addons.html#rd-party-add-ons).
 ## Basic use
-Select the [objects](https://docs.blender.org/manual/en/latest/scene_layout/object/index.html) that you want to export. In this selection, the exporter will consider all mesh objects and the first [armature object](https://docs.blender.org/manual/en/latest/animation/armatures/introduction.html#the-armature-object) that it can find.\
+Select the [objects](https://docs.blender.org/manual/en/latest/scene_layout/object/index.html) that you want to export. In this selection, the exporter will consider all [mesh objects](https://docs.blender.org/manual/en/latest/modeling/meshes/primitives.html) and the first [armature object](https://docs.blender.org/manual/en/latest/animation/armatures/introduction.html#the-armature-object) that it can find.\
 All objects should have all modifiers, except the armature, applied.\
 Navigate to `File` > `Export` > `SMF`.\
 Select the export options that you want to use and save the SMF file.
