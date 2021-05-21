@@ -69,3 +69,6 @@ Since, in the general case, bones' tails are exported the exporter inserts an ad
 
 ### Power of two textures
 TODO
+
+### Object Constraints
+[Constraints](https://docs.blender.org/manual/en/latest/animation/constraints/index.html) are currently not supported by the exporter but will be considered in a future update.
