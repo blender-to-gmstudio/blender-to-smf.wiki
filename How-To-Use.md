@@ -1,5 +1,5 @@
 ## Installation
-* Download the latest release as a zip file from the [Releases page](https://github.com/blender-to-gmstudio/blender-to-smf/releases)
+* Download the [latest](https://github.com/blender-to-gmstudio/blender-to-smf/releases/latest) release as a zip file from the [Releases page](https://github.com/blender-to-gmstudio/blender-to-smf/releases)
 * In Blender, under `Preferences`, click `Install...` and select the zip file
 * Make sure to tick the Enable checkbox to enable the addon
 
