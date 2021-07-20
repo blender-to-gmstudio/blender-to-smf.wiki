@@ -68,7 +68,10 @@ Blender allows for disconnected bones (see the Blender manual page on [Parenting
 Since, in the general case, bones' tails are exported the exporter inserts an additional SMF node for each disconnected bone to represent its head. This way, the rig comes out identical. The special case is the root bone, which acts directly as the root node.
 
 ### Power of two textures
-TODO
+You should make sure to use images with dimensions that are a power of two. Models that have texture images with different dimensions might not display correctly.
 
 ### Object Constraints
 [Constraints](https://docs.blender.org/manual/en/latest/animation/constraints/index.html) are currently not supported by the exporter but will be considered in a future update.
+
+### Modifiers
+Modifiers are not applied in version 0.8. They will be applied in the newer version.
