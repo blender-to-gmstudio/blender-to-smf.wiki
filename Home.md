@@ -5,3 +5,6 @@ This wiki will attempt to document the [SMF animation format](https://forum.yoyo
 ## Getting Started
 
 See the [How to use](https://github.com/blender-to-gmstudio/blender-to-smf/wiki/How-To-Use) page.
+
+## SMF Format
+An attempt at documenting the format can be found at the [SMF Format](https://github.com/blender-to-gmstudio/blender-to-smf/wiki/SMF-Format) page.
