@@ -8,7 +8,11 @@ TODO
 |------------|--------------|---------------|------------|----------|----------------|
 ### Header
 
+| Identifier | Tex Pos | Mat Pos | Mod Pos | Rig Pos | Ani Pos |
+|------------|---------|---------|---------|---------|---------|
+|buffer_string: "SMF_v10_by_Snidr_and_Bart"| buffer_u32 | buffer_u32 | buffer_u32 | buffer_u32 | buffer_u32 |
 
+The material position is provided in the header and refers to a valid part of the buffer but the only thing that is written is a 0 to indicate no materials.
 ### Texture Data
 |Image number|Texture 1 name|Texture 1 dimensions|Texture 1 pixel data|Texture 2 name|Texture 2 dimensions|Texture 2 pixel data| ... |
 |------------|--------------|--------------------|--------------------|--------------|--------------------|--------------------|-----|
@@ -22,7 +26,14 @@ The pixel data can be read in GameMaker using [buffer_set_surface](https://manua
 |byte: 0        |
 
 ### Rig Data
-TODO
+This part stores the data for all nodes of the rig.
+| Number of nodes | Node 0 | Node 1 | Node 2 | ... | Node n-1 |
+|-------------|--------|--------|--------|-----|----------|
+#### Data per node
+| Transform matrix | Parent bone index | Connected | Locked | Primary IK axis |
+|------------------|-------------------|-----------|--------|-----------------|
+|buffer_f32 x16|||buffer_u8: false|buffer_f32 x3: (0, 0, 0)|
+>__Note__ The root node has a parent bone index of 0, so it refers to itself.
 
 ### Model Data
 |Number of models|Size of data |Vertex data                                  |Material name |Texture name  |Visible| ... |
