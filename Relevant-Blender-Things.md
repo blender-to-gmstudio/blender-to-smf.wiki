@@ -10,3 +10,7 @@ https://gist.github.com/bartteunis/1a8d6a5c2873fa148dfd89f0303c4dd0
 https://blenderartists.org/t/whats-the-difference-of-pose-bones-matrix-basis-matrix-matrix-channel/529837
 
 [PoseBone.matrix](https://docs.blender.org/api/current/bpy.types.PoseBone.html#bpy.types.PoseBone.matrix) is the matrix in object space, which is *armature space*. When there's no transform from armature to world (i.e. identity) then this variable is basically the world DQ.
+
+SMF uses 4 weights per vertex. That means every vertex can be influenced by a maximum of 4 bones. Blender doesn't have such limitation. It does have a feature called [`Limit Total`](https://docs.blender.org/manual/en/latest/sculpt_paint/weight_paint/editing.html#limit-total) which could be of use.\
+When weight-painting in Blender, the following applies (taken from the manual on [Vertex Groups for Bones](https://docs.blender.org/manual/en/latest/sculpt_paint/weight_paint/usage.html#vertex-groups-for-bones):
+> If you paint on the mesh, a vertex group is created for the bone. If you paint on vertices outside the group, the painted vertices are automatically added to the vertex group.
