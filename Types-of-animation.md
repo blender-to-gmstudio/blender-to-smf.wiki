@@ -12,7 +12,7 @@ In GameMaker this means setting the world matrix using a call to `matrix_set`. I
 This is currently not supported by the SMF exporter. It could be supported indirectly by adding additional nodes to the rig that those mesh's vertices are then skinned to (all weight of 1). It does require nodes to be able to move freely from the rest of the rig.
 
 ### Morph
-A model's vertices are animated by interpolating the vertex positions between frames. Not supported by SMF.
+A model's vertices are animated by interpolating the vertex positions between frames. Can this be supported in SMF by using [Delta Transforms](https://docs.blender.org/manual/en/latest/scene_layout/object/properties/transforms.html#delta-transforms)?
 
 ### Skeletal
 A model's vertices are skinned to a rig or armature and then moved according to the influence that the rig's bones have on the vertices.\
