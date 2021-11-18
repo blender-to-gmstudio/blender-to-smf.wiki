@@ -5,6 +5,7 @@
 
 For more information on this you can check out Blender's manual page [on add-ons](https://docs.blender.org/manual/en/latest/editors/preferences/addons.html#rd-party-add-ons).
 ## Basic use
+### Exporting a model
 Select the [objects](https://docs.blender.org/manual/en/latest/scene_layout/object/index.html) that you want to export. In this selection, the exporter will consider all [mesh objects](https://docs.blender.org/manual/en/latest/modeling/meshes/primitives.html) and the first [armature object](https://docs.blender.org/manual/en/latest/animation/armatures/introduction.html#the-armature-object) that it can find.\
 All objects should have all modifiers, except the armature, applied.\
 Navigate to `File` > `Export` > `SMF`.\
@@ -13,6 +14,18 @@ Select the export options that you want to use and save the SMF file.
 In the export settings you can currently define a couple of additional options. The default settings are shown below.
 
 [[images/export_options_screenshot.png]]
+
+### Armature modifier settings
+SMF makes use of [dual quaternions](https://en.wikipedia.org/wiki/Dual_quaternion) when animating models. Blender, by default, does not use quaternions for deforming the vertices attached to an armature.\
+To allow this and to better reflect how an animation will look in SMF the [`Preserve Volume`](https://docs.blender.org/manual/en/latest/modeling/modifiers/deform/armature.html#options) option can be enabled on the armature modifier(s).
+
+The following image shows an armature modifier's preferred settings for use with SMF: 
+
+[[images/modifier_options.png]]
+> __Note__ The SMF exporter exports the skinning weights that are stored in vertex groups of meshes, [deform groups](https://docs.blender.org/manual/en/latest/modeling/meshes/properties/vertex_groups/vertex_weights.html#deform-groups) as Blender calls them.\
+Therefore the `Bind to Vertex Groups` option should be enabled.
+
+> __Note__ The exporter does not export bone envelopes. These can be converted to vertex groups however using [`Assign from Bone Envelopes`](https://docs.blender.org/manual/en/latest/sculpt_paint/weight_paint/editing.html#assign-from-bone-envelopes) in Weight Paint mode.
 
 ## Exporting Textures
 The exporter can pack images linked to the materials in the SMF file.\
