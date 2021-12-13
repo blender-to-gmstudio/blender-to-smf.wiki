@@ -1,9 +1,16 @@
 ## Installation
+### Basic
 * Download the [latest](https://github.com/blender-to-gmstudio/blender-to-smf/releases/latest) release as a zip file from the [Releases page](https://github.com/blender-to-gmstudio/blender-to-smf/releases)
 * In Blender, under `Preferences`, click `Install...` and select the zip file
 * Make sure to tick the Enable checkbox to enable the addon
 
 For more information on this you can check out Blender's manual page [on add-ons](https://docs.blender.org/manual/en/latest/editors/preferences/addons.html#rd-party-add-ons).
+
+### Cloning the repository
+It is also possible to clone this repository directly in case you'd like to make adjustments to the code in a local copy.
+
+On Windows the repo should be cloned in the directory `%APPDATA%\Blender Foundation\Blender\2.90\scripts\addons\` (replace `2.90` with your Blender version here) under a subdirectory that _must_ have the name `blender-to-smf`. This subdirectory name makes sure that Blender is able to find the add-on when it is run.\
+Once the add-on is set up like this you can simply switch between `dev` and `master` branch if you'd like. The `dev` branch could be less stable than the `master` branch.
 ## Basic use
 ### Exporting a model
 Select the [objects](https://docs.blender.org/manual/en/latest/scene_layout/object/index.html) that you want to export. In this selection, the exporter will consider all [mesh objects](https://docs.blender.org/manual/en/latest/modeling/meshes/primitives.html) and the first [armature object](https://docs.blender.org/manual/en/latest/animation/armatures/introduction.html#the-armature-object) that it can find.\
