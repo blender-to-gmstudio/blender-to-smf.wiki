@@ -1,3 +1,15 @@
+This page is sort of a working document in which various "technical" things are described.
+
+## Remapping the skin indices and weights
+Blender uses a lot of indirection to store just about everything. This is also true when it comes to the skinning info.\
+This part tries to give a short overview on how the exporter handles this.
+
+To begin with, animated skinned 'MESH' objects are parented to an 'ARMATURE' object and have an 'Armature' modifier that causes the mesh to be deformed.\
+For every mesh object, we first find out which indices in `mesh_object.vertex_groups` are related to the armature by comparing the names of the vertex groups to the names of the bones of the armature. We store the indices here, as the actual vertices refer to a group _index_ in the object's list of vertex groups.\
+Finally we get a direct link between vertex group index and SMF bone index by using the bindmap.
+
+__TODO__ Add some more details to this
+
 ## Constructing SMF's bindmap in Blender
 
 
