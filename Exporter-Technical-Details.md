@@ -30,7 +30,18 @@ The following image tries to show the links in a more visual way:
 
 ## The rig export in detail
 
-__TODO__
+This part is fairly complex and can likely be optimized and/or cleaned up.
+
+In this step we loop through the list of nodes that is returned by `smf_node_list`.
+The way it is currently implemented it is not a full list of valid nodes. As explained above in the construction of the node list "most" Blender bones can be mapped quite easily to SMF nodes but it gets harder when disconnected bones are included.
+The SMF nodes that represent the disconnected Blender bones' heads are represented by a `None` value in the bones list.
+This indicates that the node at that position is a node representing a disconnected bone's head. So the bone to get the information from is located at the next position in the list.
+
+The `if bone:` check that is done for every element in the bone list returns `True` on two conditions: 
+* `bone` is equal to `None`
+* `bone` is equal to `False`
+
+> __TODO__ Ideally this part gets rewritten since the current way of doing things is far from clean and readable.
 
 ## Normals
 
