@@ -10,11 +10,14 @@ Finally we get a direct link between vertex group index and SMF bone index by us
 
 __TODO__ Add some more details to this
 
-## Constructing SMF's bindmap in Blender
-
-
 ## Constructing a node list for SMF
 This is done in the function `smf_node_list`. In most cases it are the tails of the bones of an Armature in Blender that correspond to nodes in the SMF skeleton. Blender's disconnected bones correspond to SMF's detached nodes and require a bit of extra attention.
+
+[[images/construct_node_list_visualized.png]]
+
+## Constructing SMF's bindmap in Blender
+
+__TODO__
 
 ## Indirect modification of array values
 smf_dq_normalize(smf_dq_create_from_matrix(nodeM, nodeDQ));
