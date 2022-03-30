@@ -5,11 +5,15 @@ Since parts of the SMF export code are written very concisely it may be possible
 Blender uses a lot of indirection to store just about everything. This is also true when it comes to the skinning info.\
 This part tries to give a short overview on how the exporter handles this.
 
+> __Note__ This remapping happens in the function `smf_skin_indices_weights`.
+
 To begin with, animated skinned 'MESH' objects are parented to an 'ARMATURE' object and have an 'Armature' modifier that causes the mesh to be deformed.\
 For every mesh object, we first find out which indices in `mesh_object.vertex_groups` are related to the armature by comparing the names of the vertex groups to the names of the bones of the armature. We store the indices here, as the actual vertices refer to a group _index_ in the object's list of vertex groups.\
 Finally we get a direct link between vertex group index and SMF bone index by using the bindmap.
 
-__TODO__ Add some more details to this
+The following image tries to show the links in a more visual way: 
+
+[[images/vertex_weights_mapping.png]]
 
 ## Constructing a node list for SMF
 This is done in the function `smf_node_list`. In most cases it are the tails of the bones of an Armature in Blender that correspond to nodes in the SMF skeleton. Blender's disconnected bones correspond to SMF's detached nodes and require a bit of extra attention.
