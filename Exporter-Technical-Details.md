@@ -1,4 +1,5 @@
-This page is sort of a working document in which various "technical" things are described.
+This page is sort of a working document in which various "technical" things are described. It attempts to describe the inner workings of the SMF exporter in great detail.
+Since parts of the SMF export code are written very concisely it may be possible that what the code actually does isn't really clear.
 
 ## Remapping the skin indices and weights
 Blender uses a lot of indirection to store just about everything. This is also true when it comes to the skinning info.\
