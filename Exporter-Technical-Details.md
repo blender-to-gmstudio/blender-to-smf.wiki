@@ -20,6 +20,9 @@ This is done in the function `smf_node_list`. In most cases it are the tails of 
 
 __TODO__
 
+## Normals
+
+__TODO__ !
 
 ## Older information
 
