@@ -31,53 +31,6 @@ A good introduction to dual quaternions can be found at http://web.cs.iastate.ed
 
 There are three possible definitions for the conjugate of a dual quaternion. The second one is the one used by SMF.
 
-# Data Structures
-## Animation Rig
-NodeList: a list of animation nodes
-
-BindMap: Indicates for each node whether it is a bone and how it is bound to the shader (only bones are sent to the shader)
-
-BoneNum: Number of bones
-
-## Animation Node
-Name
-
-WorldDQ
-
-LocalDQ
-
-WorldDQConjugate
-
-LocalDQConjugate
-
-Parent
-
-Children
-
-Descendants
-
-IsBone
-
-Length
-
-PrimaryAxis
-
-Locked
-
-LockedPos
-
-Num
-
-
-## Animation
-### The keyframe grid
-| Keyframe index| 0                   | 1    |
-| ------------- | ------------------- | ---- |
-| Keyframe time | 0                   | .25  |
-| Keyframe data | \[ \[0, 0, 0, 1, 0, 0, 0, 0 \], \[ \[0, 0, 0, 1, 0, 0, 0, 0 \], \[ \[0, 0, 0, 1, 0, 0, 0, 0 \] \] | \[ \[0, 0, 0, 1, 0, 0, 0, 0 \], \[ \[0, 0, 0, 1, 0, 0, 0, 0 \], \[ \[0, 0, 0, 1, 0, 0, 0, 0 \] \] |
-| Info          | Keyframe at time 0, 3 node DQs, each set to the identity DQ (no change in transform)| Keyframe at time .25, 3 node DQs, each set to the identity DQ (no change in transform) |
-
-The number of items in the keyframe data array equals the number of nodes. Each array holds one value per node.
 
 ## Older information
 
