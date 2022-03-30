@@ -1,6 +1,19 @@
 This page is sort of a working document in which various "technical" things are described. It attempts to describe the inner workings of the SMF exporter in great detail.
 Since parts of the SMF export code are written very concisely it may be possible that what the code actually does isn't really clear.
 
+## The selection to be exported
+
+__TODO__
+
+## Constructing a node list for SMF
+This is done in the function `smf_node_list`. In most cases it are the tails of the bones of an Armature in Blender that correspond to nodes in the SMF skeleton. Blender's disconnected bones correspond to SMF's detached nodes and require a bit of extra attention.
+
+[[images/construct_node_list_visualized.png]]
+
+## Constructing SMF's bindmap in Blender
+
+__TODO__
+
 ## Remapping the skin indices and weights
 Blender uses a lot of indirection to store just about everything. This is also true when it comes to the skinning info.\
 This part tries to give a short overview on how the exporter handles this.
@@ -15,18 +28,17 @@ The following image tries to show the links in a more visual way:
 
 [[images/vertex_weights_mapping.png]]
 
-## Constructing a node list for SMF
-This is done in the function `smf_node_list`. In most cases it are the tails of the bones of an Armature in Blender that correspond to nodes in the SMF skeleton. Blender's disconnected bones correspond to SMF's detached nodes and require a bit of extra attention.
-
-[[images/construct_node_list_visualized.png]]
-
-## Constructing SMF's bindmap in Blender
+## The rig export in detail
 
 __TODO__
 
 ## Normals
 
 __TODO__ !
+
+## Animation export
+
+__TODO__
 
 ## Older information
 
