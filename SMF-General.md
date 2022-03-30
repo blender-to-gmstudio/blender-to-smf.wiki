@@ -136,3 +136,15 @@ Num
 | Info          | Keyframe at time 0, 3 node DQs, each set to the identity DQ (no change in transform)| Keyframe at time .25, 3 node DQs, each set to the identity DQ (no change in transform) |
 
 The number of items in the keyframe data array equals the number of nodes. Each array holds one value per node.
+
+## Indirect modification of array values
+smf_dq_normalize(smf_dq_create_from_matrix(nodeM, nodeDQ));
+
+The above line is a good example.
+The way it works is a lot like operator chaining in e.g. C/C++.
+The second argument to smf_dq_create_from_matrix, here nodeDQ, is the DQ to store the result in.
+It is the _reference_ to nodeDQ that is returned, making it possible to immediately call smf_dq_normalize on it.
+
+A good introduction to dual quaternions can be found at http://web.cs.iastate.edu/~cs577/handouts/dual-quaternion.pdf and at  https://borodust.org/public/shared/beginner_dual_quats.pdf
+
+There are three possible definitions for the conjugate of a dual quaternion. The second one is the one used by SMF.
