@@ -14,6 +14,7 @@ __TODO__ Add some more details to this
 
 
 ## Constructing a node list for SMF
+This is done in the function `smf_node_list`. In most cases it are the tails of the bones of an Armature in Blender that correspond to nodes in the SMF skeleton. Blender's disconnected bones correspond to SMF's detached nodes and require a bit of extra attention.
 
 ## Indirect modification of array values
 smf_dq_normalize(smf_dq_create_from_matrix(nodeM, nodeDQ));
