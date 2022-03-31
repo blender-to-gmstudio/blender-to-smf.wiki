@@ -57,3 +57,9 @@ TODO
 
 ## SMF v7
 TODO
+
+## SMF v1
+TODO
+
+## Older versions
+TODO
