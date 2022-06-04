@@ -94,4 +94,4 @@ You should make sure to use images with dimensions that are a power of two. Mode
 [Constraints](https://docs.blender.org/manual/en/latest/animation/constraints/index.html) are currently not supported by the exporter but will be considered in a future update.
 
 ### Modifiers
-[Modifiers](https://docs.blender.org/manual/en/latest/modeling/modifiers/index.html) are not applied in version 0.8. They will be applied in the newer version.
+[Modifiers](https://docs.blender.org/manual/en/latest/modeling/modifiers/index.html) are not applied in version 0.8. They are applied in version 0.9.
