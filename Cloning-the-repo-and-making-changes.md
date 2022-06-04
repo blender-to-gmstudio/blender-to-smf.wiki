@@ -8,4 +8,4 @@ Once the add-on is set up like this you can simply switch between `dev` and `mas
 ## Reloading the add-on after making changes
 After making changes you'll have to reload the add-on in Blender. This means closing Blender entirely and opening it again.
 
-> __Important__ From [0257abb](https://github.com/blender-to-gmstudio/blender-to-smf/commit/0257abbc040a75a87c5eb88b25575a13a7b22c3b) the SMF exporter supports reloading in Blender without the need to restart. See [Reload Scripts](https://docs.blender.org/manual/en/latest/advanced/operators.html#reload-scripts)
+> __Important__ From [0257abb](https://github.com/blender-to-gmstudio/blender-to-smf/commit/0257abbc040a75a87c5eb88b25575a13a7b22c3b) the SMF exporter supports reloading in Blender without the need to restart. See [`Reload Scripts`](https://docs.blender.org/manual/en/latest/advanced/operators.html#reload-scripts) and [`bpy.ops.script.reload`](https://docs.blender.org/api/current/bpy.ops.script.html#bpy.ops.script.reload).
