@@ -19,7 +19,13 @@ This is done in the function `smf_node_list`. In most cases it are the tails of 
 
 ## Constructing SMF's bindmap in Blender
 
-__TODO__
+The bindmap contains those nodes that represent a bone in SMF. Only information of bones (or, alternatively, of nodes that represent bones) are sent to the shader.
+
+> __Important__ Every SMF node that has a parent and is attached to it, represents a bone.
+
+According to the above it is clear that not all bones in a Blender armature end up in SMF's bindmap.
+
+> __Note__ The bindmap is constructed from the list of bones in `smf_bindmap`.
 
 ## Remapping the skin indices and weights
 Blender uses a lot of indirection to store just about everything. This is also true when it comes to the skinning info.\
