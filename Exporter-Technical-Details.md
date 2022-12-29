@@ -58,7 +58,15 @@ The `if bone:` check that is done for every element in the bone list returns `Tr
 
 ## Normals
 
-__TODO__ !
+Blender meshes store normal information of polygon/face normals in [`Mesh.polygon_normals`](https://docs.blender.org/api/current/bpy.types.Mesh.html#bpy.types.Mesh.polygon_normals) and of vertices in [`Mesh.vertex_normals`](https://docs.blender.org/api/current/bpy.types.Mesh.html#bpy.types.Mesh.vertex_normals). These are the pre-calculated ones.
+
+Together with a mesh's auto-smooth property and a polygon's `use_smooth` property, and other things such as sharp edges the final normal is determined.
+
+In practice Custom Split Normals Data may also be used, for those situations where e.g. normals are copy-pasted or are pointed in a certain direction.
+
+The final result of the vertex normals _per face_ is always stored in the loop normals ([`MeshLoop.normal`](https://docs.blender.org/api/current/bpy.types.MeshLoop.html#bpy.types.MeshLoop.normal)). By default all loop normals are `(0, 0, 0)` however. To calculate them [`Mesh.calc_normals_split`](https://docs.blender.org/api/current/bpy.types.Mesh.html#bpy.types.Mesh.calc_normals_split) can be used. After this, the updated values that take into account everything that Blender supports can be found in `MeshLoop.normal`.
+
+> __IMPORTANT__ Loop normals are lost when using the [BMesh Module](https://docs.blender.org/api/current/bmesh.html). This is a known issue with Blender ([T45151](https://developer.blender.org/T45151)). Most operations have an equivalent in [Mesh](https://docs.blender.org/api/current/bpy.types.Mesh.html) though.
 
 ## Animation export
 
