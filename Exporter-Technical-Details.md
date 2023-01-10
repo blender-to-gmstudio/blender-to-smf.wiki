@@ -6,7 +6,7 @@ Since parts of the SMF export code are written very concisely it may be possible
 There are quite a few ways in ways the data in a Blender scene can be mapped to SMF building blocks (models, textures, rigs, animations).
 The current release of the exporter (v0.8 and the newer code in `dev`) handles things in a fairly basic way: the scene selection (or all scene objects) is checked, mesh-like objects and the first armature object in the selection are considered for export.
 The only "animated" data that is exported is that of the armature, if one is present and has animation data.\
-Other objects in the Blender scene can have animation data as well however. The objects have a position, rotation and scale which could be represented by a node in the SMF rig.
+Other objects in the Blender scene can have animation data as well however. The objects have a position, rotation and scale which could be represented by two nodes in the SMF rig: one for the (imaginary) bone's head and one for its tail. The bone head's node will always be detached so it can move around freely (i.e. have a translation relative to its parent node)
 More generally, it may be possible to represent the entire hierarchy of the scene being exported as a hierarchy of nodes in SMF.\
 This would have the added advantage of also including basic animations of separate models that aren't skinned to an armature. More importantly it would allow for very complex animations and even entire cutscenes to be exported to SMF.
 
