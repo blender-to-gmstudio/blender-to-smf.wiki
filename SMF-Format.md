@@ -18,7 +18,7 @@ The material position is provided in the header and refers to a valid part of th
 |------------|--------------|--------------------|--------------------|--------------|--------------------|--------------------|-----|
 |byte        |C-style string|ushort, ushort      |ABGR values|...||||
 
-The pixel data can be read in GameMaker using [buffer_set_surface](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Buffers/buffer_set_surface.htm) and converted to a sprite using [sprite_create_from_surface](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Asset_Management/Sprites/Sprite_Manipulation/sprite_create_from_surface.htm).
+The pixel data can be read in GameMaker using [`buffer_set_surface`](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Buffers/buffer_set_surface.htm) and converted to a sprite using [`sprite_create_from_surface`](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Asset_Management/Sprites/Sprite_Manipulation/sprite_create_from_surface.htm).
 
 ### Material Data
 |Material number|
