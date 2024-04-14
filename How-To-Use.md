@@ -79,6 +79,7 @@ TODO
 TODO
 
 ## Things to keep in mind
+
 ### Mapping the root bone
 Blender uses [bones](https://docs.blender.org/manual/en/latest/animation/armatures/bones/index.html) while SMF uses nodes. Because Blender has no concept of nodes - it does mention `joints` - it means that two bones that have their head _joint_ in the same location don't have a shared parent _node_.\
 Because of this you should make sure to have a single root bone in Blender that acts as the root node in SMF. The root bone's head is never exported.
@@ -86,6 +87,15 @@ Because of this you should make sure to have a single root bone in Blender that 
 ### Disconnected bones/Detached nodes
 Blender allows for disconnected bones (see the Blender manual page on [Parenting](https://docs.blender.org/manual/en/latest/animation/armatures/bones/editing/parenting.html)). This Blender feature largely corresponds to the detached nodes feature of SMF.\
 Since, in the general case, bones' tails are exported the exporter inserts an additional SMF node for each disconnected bone to represent its head. This way, the rig comes out identical. The special case is the root bone, which acts directly as the root node.
+
+### Bone Scale
+
+All bones must have their scale set to 1 and scale cannot be animated (i.e. keyframed). This is because of how the SMF format stores transforms: as dual quaternions. Dual quaternions store a translation in the first quaternion (the _real_ quaternion) and an orientation in the second quaternion (the _dual_ quaternion), they cannot store a scale factor.
+
+This means that: 
+
+* Any scaling you do to bones must be applied. The bone scale of all bones to be exported must be 1.
+* Bone scale cannot be animated, i.e. an animation cannot contain any `Scale` keyframes (see [Manipulating Keyframes](https://docs.blender.org/manual/en/latest/editors/dope_sheet/introduction.html#manipulating-keyframes)).
 
 ### Power of two textures
 You should make sure to use images with dimensions that are a power of two. Models that have texture images with different dimensions might not display correctly.
