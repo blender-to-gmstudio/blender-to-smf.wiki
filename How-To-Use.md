@@ -62,6 +62,8 @@ You can choose to export either keyframes or samples.
 
 `Samples` creates _new_ keyframes for the animations that are exported, by chopping up the entire action in `subdivisions` equal pieces. The number of keyframes that are exported for an animation is `subdivisions+1`, including one at the start (SMF keyframe time 0) and one at the end (SMF keyframe time 1).
 
+[[images/export_keyframes_vs_samples.png]]
+
 ### Sample Frame Multiplier
 This value isn't used directly by the exporter itself. It corresponds to SMF's `Sample Frame Multiplier` setting.\
 The value that you define here is the sample frame multiplier value that gets exported for each animation.
