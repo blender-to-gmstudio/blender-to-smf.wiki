@@ -1,6 +1,6 @@
 Welcome to the Blender to SMF wiki!
 
-This wiki will attempt to document the [SMF animation format](https://forum.yoyogames.com/index.php?threads/smf-3d-skeletal-animation-new-version-available.19806/#post-125371) for GameMaker:Studio and the way it is mapped to Blender.
+This wiki will attempt to document the [SMF animation format](https://forum.yoyogames.com/index.php?threads/smf-3d-skeletal-animation-new-version-available.19806/#post-125371) for GameMaker and the way it is mapped to Blender.
 
 ## Getting Started
 
