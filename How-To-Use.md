@@ -107,3 +107,7 @@ You should make sure to use images with dimensions that are a power of two. Mode
 
 ### Modifiers
 [Modifiers](https://docs.blender.org/manual/en/latest/modeling/modifiers/index.html) are not applied in version 0.8. They are applied in version 0.9.
+
+### Auto Smooth
+
+Blender 4.1 changed how auto smoothing works. In versions up to 4.0, [Auto Smooth](https://docs.blender.org/api/4.0/bpy.types.Mesh.html#bpy.types.Mesh.use_auto_smooth) and the [Auto Smooth Angle](https://docs.blender.org/api/4.0/bpy.types.Mesh.html#bpy.types.Mesh.auto_smooth_angle) were a property of the mesh. These properties were removed and replaced by the [Smooth By Angle Modifier](https://docs.blender.org/manual/en/4.2/modeling/modifiers/normals/smooth_by_angle.html). The exporter will not call `Mesh.calc_normals_split()` when the Blender version is greater than or equal to 4.1. The exported normals will still be correct though.
