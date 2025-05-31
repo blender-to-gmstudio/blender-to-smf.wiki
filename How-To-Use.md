@@ -14,7 +14,6 @@ This is described in more detail under [Cloning the repo and making changes](htt
 ## Basic use
 ### Exporting a model
 Select the [objects](https://docs.blender.org/manual/en/latest/scene_layout/object/index.html) that you want to export. In this selection, the exporter will consider all [mesh objects](https://docs.blender.org/manual/en/latest/modeling/meshes/primitives.html) and the first [armature object](https://docs.blender.org/manual/en/latest/animation/armatures/introduction.html#the-armature-object) that it can find.\
-All objects should have all [modifiers](https://docs.blender.org/manual/en/latest/modeling/modifiers/index.html), except the armature, applied.\
 Navigate to `File` > `Export` > `SMF`.\
 Select the export options that you want to use and save the SMF file.
 
