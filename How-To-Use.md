@@ -44,6 +44,8 @@ Visually, the [shader node](https://docs.blender.org/manual/en/latest/render/sha
 ## Exporting Animations
 SMF supports multiple animations. Blender also supports this, _in a way_, by allowing you to link multiple [actions](https://docs.blender.org/manual/en/latest/animation/actions.html) to the same armature via [Nonlinear Animation](https://docs.blender.org/manual/en/latest/editors/nla/index.html).
 >__Note__ Throughout this wiki the terms `action` and `animation` are used interchangeably. You could say that, in Blender, `actions` are used to store animation data. In SMF, `animations` store animation data.
+
+>__Important__ In order for an animation to be exported correctly the [armature object](https://docs.blender.org/manual/en/latest/animation/armatures/introduction.html#the-armature-object) needs to be in **Pose Position**. If the armature object is set to **Rest Position**, animations and keyframes are exported, but each of them will be in the rest position.
 ### Export NLA Tracks
 By default the exporter checks if the selected armature object has an action set.\
 In this case the action is exported and the SMF model will contain a single animation.
