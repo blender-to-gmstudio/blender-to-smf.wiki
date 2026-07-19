@@ -75,12 +75,6 @@ Enable the following Armature Options when importing models:
 * `Fix Leaf Bones`
 * `Find Bone Chains`
 
-### FBX
-TODO
-
-### MakeHuman
-TODO
-
 ## Things to keep in mind
 
 ### Mapping the root bone
