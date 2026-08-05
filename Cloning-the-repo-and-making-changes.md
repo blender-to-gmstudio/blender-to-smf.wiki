@@ -1,5 +1,5 @@
 ## Cloning the repository
-On Windows the repository should be cloned in the directory `%APPDATA%\Blender Foundation\Blender\2.90\scripts\addons\` (replace `2.90` with your Blender version here) under a subdirectory that _must_ have the name `blender-to-smf`. This subdirectory name makes sure that Blender is able to find the add-on when it starts.\
+On Windows the repository should be cloned in the directory `%APPDATA%\Blender Foundation\Blender\4.5\scripts\addons\` (replace `4.5` with your Blender version here) under a subdirectory that _must_ have the name `blender-to-smf`. This subdirectory name makes sure that Blender is able to find the add-on when it starts.\
 Once the add-on is set up like this you can simply switch between `dev` and `master` branch if you'd like. The `dev` branch could be less stable than the `master` branch.
 
 [[images/blender_addon_dir.png]]
